@@ -9,7 +9,7 @@
 
 *A Flagship AI Research & Model Development Division of [M.TAQI-COMPANY](https://taqi-company.duckdns.org/)*
 
-[![Owner Website](https://img.shields.io/badge/👑_Owner-Muhammad_Taqi-mtlegend.duckdns.org-ff9d00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mtlegend.duckdns.org/)
+[![Owner Website](https://img.shields.io/badge/%F0%9F%91%91_GITHUB-MUHAMMAD_TAQI-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://mtlegend.duckdns.org/)
 [![Hugging Face Org](https://img.shields.io/badge/🤗_Hugging_Face-M--TAQI--STUDIO-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/M-TAQI-STUDIO)
 [![AVELIA Platform](https://img.shields.io/badge/🌟_Main_Project-AVELIA-ff9d00?style=for-the-badge&logo=rocket&logoColor=white)](https://avelia.oneapp.dev/)
 [![Studio Website](https://img.shields.io/badge/🌐_Studio_Website-Visit_Now-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://m.taqi-studio.duckdns.org/)
