@@ -1,38 +1,58 @@
-<div align="center">
-<img src="https://yt3.ggpht.com/3fZrMJctbJI1GBHd01n8mz236L_B0Lpo2Cluzr3PttQj1WvOVN3lOaz2eWFqKvUYqBQ5vhXRyjP8=s640-c-fcrop64=1,00000000ffffffff-rw-nd-v1" alt="Muhammad Taqi — Founder & Owner of M-TAQI-STUDIO" width="130" style="border-radius:50%; border:3px solid #ff9d00;" />
-<img src="https://yt3.ggpht.com/A6t3SspjnJVNmBr-PLABIpdT_n1V7s1YgFKWKw2QF9qnYh69GuI5HAd7S2oUHKzJCGBnlTbiFvsUgQ=s640-c-fcrop64=1,00004659ffffb9a6-rw-nd-v1" alt="Muhammad Taqi — Founder & Owner of M-TAQI-STUDIO" width="130" style="border-radius:50%; border:3px solid #ff9d00;" />
+<p align="center">
+  <img src="assets/avatar1.png" alt="Muhammad Taqi — Founder & Owner of M-TAQI-STUDIO" width="130" height="130" />
+  <br/>
+  <img src="assets/avatar2.png" alt="Muhammad Taqi — Founder & Owner of M-TAQI-STUDIO" width="130" height="130" />
+</p>
 
-# 🚀 M-TAQI-STUDIO
+<h1 align="center">🚀 M-TAQI-STUDIO</h1>
 
-**AI Model Developer • Text Generation • Image-Text-to-Text • Image Generation • Video Generation**
+<p align="center">
+  <b>AI Model Developer • Text Generation • Image-Text-to-Text • Image Generation • Video Generation</b>
+  <br/>
+  <i>A Flagship AI Research & Model Development Division of <a href="https://taqi-company.duckdns.org/">M.TAQI-COMPANY</a></i>
+</p>
 
-*A Flagship AI Research & Model Development Division of [M.TAQI-COMPANY](https://taqi-company.duckdns.org/)*
-
-[![Owner Website](https://img.shields.io/badge/%F0%9F%91%91_GITHUB-MUHAMMAD_TAQI-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://mtlegend.duckdns.org/)
-[![Hugging Face Org](https://img.shields.io/badge/🤗_Hugging_Face-M--TAQI--STUDIO-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/M-TAQI-STUDIO)
-[![GITHUB](https://img.shields.io/badge/%F0%9F%91%91_GITHUB-M--TAQI--STUDIO-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://github.com/M-TAQI-STUDIO)
-[![ONEAPP](https://img.shields.io/badge/%F0%9F%91%91_ONEAPP-M--TAQI--STUDIO-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://m-taqi-studio.oneapp.dev/)
-[![AVELIA Platform](https://img.shields.io/badge/🌟_Main_Project-AVELIA-ff9d00?style=for-the-badge&logo=rocket&logoColor=white)](https://avelia.oneapp.dev/)
-[![Studio Website](https://img.shields.io/badge/🌐_Studio_Website-Visit_Now-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://m.taqi-studio.duckdns.org/)
-[![Parent Company](https://img.shields.io/badge/🏢_Parent_Company-M.TAQI--COMPANY-2ea44f?style=for-the-badge&logo=building&logoColor=white)](https://taqi-company.duckdns.org/)
-
-</div>
+<p align="center">
+  <a href="https://mtlegend.duckdns.org/">
+    <img src="https://img.shields.io/badge/%F0%9F%91%91_OWNER-MUHAMMAD_TAQI-FFD21E?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Owner Website" />
+  </a>
+  <a href="https://huggingface.co/M-TAQI-STUDIO">
+    <img src="https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-M--TAQI--STUDIO-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face Org" />
+  </a>
+  <a href="https://github.com/M-TAQI-STUDIO">
+    <img src="https://img.shields.io/badge/%F0%9F%90%99_GITHUB-M--TAQI--STUDIO-FFD21E?style=for-the-badge&logo=github&logoColor=black" alt="GitHub Org" />
+  </a>
+  <a href="https://m-taqi-studio.oneapp.dev/">
+    <img src="https://img.shields.io/badge/%F0%9F%91%91_ONEAPP-M--TAQI--STUDIO-FFD21E?style=for-the-badge&logo=googlechrome&logoColor=black" alt="OneApp" />
+  </a>
+  <a href="https://avelia.oneapp.dev/">
+    <img src="https://img.shields.io/badge/%F0%9F%8C%9F_Main_Project-AVELIA-ff9d00?style=for-the-badge&logo=rocket&logoColor=white" alt="AVELIA Platform" />
+  </a>
+  <a href="https://m.taqi-studio.duckdns.org/">
+    <img src="https://img.shields.io/badge/%F0%9F%8C%90_Studio_Website-Visit_Now-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Studio Website" />
+  </a>
+  <a href="https://taqi-company.duckdns.org/">
+    <img src="https://img.shields.io/badge/%F0%9F%8F%A2_Parent_Company-M.TAQI--COMPANY-2ea44f?style=for-the-badge&logo=building&logoColor=white" alt="Parent Company" />
+  </a>
+</p>
 
 ---
 
 ## 👑 Owner & Founder
 
-<div align="center">
+<p align="center">
+  <img src="assets/avatar1.png" alt="Muhammad Taqi" width="110" height="110" />
+</p>
 
-<img src="https://yt3.ggpht.com/3fZrMJctbJI1GBHd01n8mz236L_B0Lpo2Cluzr3PttQj1WvOVN3lOaz2eWFqKvUYqBQ5vhXRyjP8=s640-c-fcrop64=1,00000000ffffffff-rw-nd-v1" alt="Muhammad Taqi" width="110" style="border-radius:50%; border:3px solid #ff9d00;" />
+<h3 align="center">Muhammad Taqi</h3>
 
-### **Muhammad Taqi**
-
-**Founder & Owner of M-TAQI-STUDIO & M.TAQI-COMPANY**
-
-[![Owner Website](https://img.shields.io/badge/🌐_Owner_Website-mtlegend.duckdns.org-ff9d00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mtlegend.duckdns.org/)
-
-</div>
+<p align="center">
+  <b>Founder & Owner of M-TAQI-STUDIO & M.TAQI-COMPANY</b>
+  <br/>
+  <a href="https://mtlegend.duckdns.org/">
+    <img src="https://img.shields.io/badge/%F0%9F%8C%90_Owner_Website-mtlegend.duckdns.org-ff9d00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Owner Website" />
+  </a>
+</p>
 
 > 🌐 **Official Owner Website / Portfolio:** [mtlegend.duckdns.org](https://mtlegend.duckdns.org/)
 
@@ -143,22 +163,41 @@ All accounts, models, and repositories under this organization are owned and man
 
 ## 🌐 Connect With Our Network
 
-<div align="center">
+<p align="center">
+  <a href="https://mtlegend.duckdns.org/">
+    <img src="https://img.shields.io/badge/%F0%9F%91%91_Owner-Muhammad_Taqi-ff9d00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Owner Website" />
+  </a>
+  <a href="https://huggingface.co/M-TAQI-STUDIO">
+    <img src="https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-M--TAQI--STUDIO-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  </a>
+  <a href="https://avelia.oneapp.dev/">
+    <img src="https://img.shields.io/badge/%F0%9F%8C%9F_AVELIA-Platform-ff9d00?style=for-the-badge&logo=rocket&logoColor=white" alt="AVELIA" />
+  </a>
+  <a href="https://m.taqi-studio.duckdns.org/">
+    <img src="https://img.shields.io/badge/%F0%9F%8C%90_Studio_Website-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Studio" />
+  </a>
+  <a href="https://taqi-company.duckdns.org/">
+    <img src="https://img.shields.io/badge/%F0%9F%8F%A2_M.TAQI--COMPANY-2ea44f?style=for-the-badge&logo=building&logoColor=white" alt="Company" />
+  </a>
+</p>
 
-[![Owner Website](https://img.shields.io/badge/👑_Owner-Muhammad_Taqi-mtlegend.duckdns.org-ff9d00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mtlegend.duckdns.org/)
-[![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-M--TAQI--STUDIO-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/M-TAQI-STUDIO)
-[![AVELIA](https://img.shields.io/badge/🌟_AVELIA-Platform-ff9d00?style=for-the-badge&logo=rocket&logoColor=white)](https://avelia.oneapp.dev/)
-[![Studio](https://img.shields.io/badge/🌐_Studio_Website-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://m.taqi-studio.duckdns.org/)
-[![Company](https://img.shields.io/badge/🏢_M.TAQI--COMPANY-2ea44f?style=for-the-badge&logo=building&logoColor=white)](https://taqi-company.duckdns.org/)
-
-[![YouTube Studio](https://img.shields.io/badge/YouTube-M.TAQI--STUDIO-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@M.TAQI-STUDIO)
-[![YouTube Company](https://img.shields.io/badge/YouTube-M.TAQI--COMPANY-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@M.TAQI-COMPANY)
-[![YouTube AVELIA](https://img.shields.io/badge/YouTube-AVELIA.S-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@AVELIA.S)
-[![YouTube LYRAMOON](https://img.shields.io/badge/YouTube-LYRAMOON--STUDIO-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@LYRAMOON-STUDIO)
-
-[![Facebook](https://img.shields.io/badge/Facebook-Official_Page-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61563069383023)
-
-</div>
+<p align="center">
+  <a href="https://www.youtube.com/@M.TAQI-STUDIO">
+    <img src="https://img.shields.io/badge/YouTube-M.TAQI--STUDIO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Studio" />
+  </a>
+  <a href="https://www.youtube.com/@M.TAQI-COMPANY">
+    <img src="https://img.shields.io/badge/YouTube-M.TAQI--COMPANY-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Company" />
+  </a>
+  <a href="https://www.youtube.com/@AVELIA.S">
+    <img src="https://img.shields.io/badge/YouTube-AVELIA.S-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube AVELIA" />
+  </a>
+  <a href="https://www.youtube.com/@LYRAMOON-STUDIO">
+    <img src="https://img.shields.io/badge/YouTube-LYRAMOON--STUDIO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube LYRAMOON" />
+  </a>
+  <a href="https://www.facebook.com/profile.php?id=61563069383023">
+    <img src="https://img.shields.io/badge/Facebook-Official_Page-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+</p>
 
 ---
 
@@ -175,12 +214,10 @@ All accounts, models, and repositories under this organization are owned and man
 
 ---
 
-<div align="center">
-
-**⭐ Building open models for text, image, and video generation — one checkpoint at a time.**
-
-*👑 Owner: [Muhammad Taqi](https://mtlegend.duckdns.org/) • 🤗 Models on [Hugging Face](https://huggingface.co/M-TAQI-STUDIO) • 🐙 Code on [GitHub](https://github.com/M-TAQI-STUDIO)*
-
-<sub>© Muhammad Taqi — M-TAQI-STUDIO • M.TAQI-COMPANY. All rights reserved.</sub>
-
-</div>
+<p align="center">
+  <b>⭐ Building open models for text, image, and video generation — one checkpoint at a time.</b>
+  <br/><br/>
+  <i>👑 Owner: <a href="https://mtlegend.duckdns.org/">Muhammad Taqi</a> • 🤗 Models on <a href="https://huggingface.co/M-TAQI-STUDIO">Hugging Face</a> • 🐙 Code on <a href="https://github.com/M-TAQI-STUDIO">GitHub</a></i>
+  <br/><br/>
+  <sub>© Muhammad Taqi — M-TAQI-STUDIO • M.TAQI-COMPANY. All rights reserved.</sub>
+</p>
