@@ -11,7 +11,8 @@
 
 [![Owner Website](https://img.shields.io/badge/%F0%9F%91%91_GITHUB-MUHAMMAD_TAQI-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://mtlegend.duckdns.org/)
 [![Hugging Face Org](https://img.shields.io/badge/🤗_Hugging_Face-M--TAQI--STUDIO-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/M-TAQI-STUDIO)
-[![Hugging Face Org](https://img.shields.io/badge/%F0%9F%91%91_ONECOMPILER-M--TAQI--STUDIO-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://m-taqi-studio.oneapp.dev/)
+[![GITHUB](https://img.shields.io/badge/%F0%9F%91%91_GITHUB-M--TAQI--STUDIO-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://github.com/M-TAQI-STUDIO)
+[![ONEAPP](https://img.shields.io/badge/%F0%9F%91%91_ONEAPP-M--TAQI--STUDIO-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://m-taqi-studio.oneapp.dev/)
 [![AVELIA Platform](https://img.shields.io/badge/🌟_Main_Project-AVELIA-ff9d00?style=for-the-badge&logo=rocket&logoColor=white)](https://avelia.oneapp.dev/)
 [![Studio Website](https://img.shields.io/badge/🌐_Studio_Website-Visit_Now-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://m.taqi-studio.duckdns.org/)
 [![Parent Company](https://img.shields.io/badge/🏢_Parent_Company-M.TAQI--COMPANY-2ea44f?style=for-the-badge&logo=building&logoColor=white)](https://taqi-company.duckdns.org/)
