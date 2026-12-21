@@ -1,5 +1,4 @@
 <div align="center">
-
 <img src="https://yt3.ggpht.com/3fZrMJctbJI1GBHd01n8mz236L_B0Lpo2Cluzr3PttQj1WvOVN3lOaz2eWFqKvUYqBQ5vhXRyjP8=s640-c-fcrop64=1,00000000ffffffff-rw-nd-v1" alt="Muhammad Taqi — Founder & Owner of M-TAQI-STUDIO" width="130" style="border-radius:50%; border:3px solid #ff9d00;" />
 <img src="https://yt3.ggpht.com/A6t3SspjnJVNmBr-PLABIpdT_n1V7s1YgFKWKw2QF9qnYh69GuI5HAd7S2oUHKzJCGBnlTbiFvsUgQ=s640-c-fcrop64=1,00004659ffffb9a6-rw-nd-v1" alt="Muhammad Taqi — Founder & Owner of M-TAQI-STUDIO" width="130" style="border-radius:50%; border:3px solid #ff9d00;" />
 
